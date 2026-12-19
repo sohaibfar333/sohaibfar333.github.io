@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sohaib ur Rehman Farooqi | Electrical Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --primary: #3a70c2;
+      --primary-dark: #2c5aa0;
+      --accent: #1e716f;
+      --whatsapp: #25d366;
+      --whatsapp-dark: #1da851;
+      --bg: #ffffff;
+      --bg-soft: #f5f7fa;
+      --text: #1a202c;
+      --text-muted: #5a6577;
+      --border: #e5e9f0;
+      --radius: 12px;
+      --shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+      --max-width: 1080px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: 72px 0;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+
+    .section-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .nav-brand {
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--primary);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    /* 1. Hero */
+    .hero {
+      padding: 88px 0 72px;
+      background: linear-gradient(180deg, var(--bg-soft) 0%, var(--bg) 100%);
+    }
+
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+
+    .hero-photo-wrap {
+      flex-shrink: 0;
+    }
+
+    .hero-photo {
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      border: 5px solid #ffffff;
+      box-shadow: 0 12px 32px rgba(58, 112, 194, 0.18);
+      background-color: #e5e9f0;
+      display: block;
+    }
+
+    .hero-content {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--accent);
+      background: rgba(30, 113, 111, 0.1);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      margin-bottom: 10px;
+    }
+
+    .hero-role {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: var(--primary);
+      margin-bottom: 16px;
+    }
+
+    .hero-bio {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin-bottom: 28px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(58, 112, 194, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-dark);
+    }
+
+    .btn-outline {
+      background-color: #ffffff;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+    }
+
+    .btn-outline:hover {
+      background-color: rgba(58, 112, 194, 0.06);
+    }
+
+    .btn-whatsapp {
+      background-color: var(--whatsapp);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(37, 211, 102, 0.28);
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--whatsapp-dark);
+    }
+
+    /* 2. Numbers Strip */
+    .numbers-strip {
+      padding: 36px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background-color: #ffffff;
+    }
+
+    .numbers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 24px;
+      text-align: center;
+    }
+
+    .number-value {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    .number-label {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* 3. Projects */
+    .projects-section {
+      background-color: var(--bg-soft);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .project-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .project-img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      background: linear-gradient(135deg, #3a70c2 0%, #1e716f 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 500;
+      padding: 16px;
+      text-align: center;
+    }
+
+    .project-body {
+      padding: 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .project-result {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background-color: var(--bg-soft);
+      color: var(--accent);
+      border: 1px solid var(--border);
+    }
+
+    .project-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .project-link:hover {
+      text-decoration: underline;
+    }
+
+    /* 4. Experience */
+    .exp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .exp-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .exp-role {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .exp-org {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    .exp-date {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      background: var(--bg-soft);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .exp-card ul {
+      padding-left: 18px;
+      color: var(--text-muted);
+      font-size: 0.93rem;
+    }
+
+    .exp-card li {
+      margin-bottom: 6px;
+    }
+
+    /* 5. Skills */
+    .skills-section {
+      background-color: var(--bg-soft);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .skill-group {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .skill-group h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 14px;
+    }
+
+    /* 6. Contact */
+    .contact-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px 32px;
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin: 24px 0 28px;
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text);
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .contact-item:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Floating WhatsApp Button */
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background-color: var(--whatsapp);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
+      z-index: 999;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.08);
+      background-color: var(--whatsapp-dark);
+    }
+
+    .whatsapp-float svg {
+      width: 28px;
+      height: 28px;
+      fill: currentColor;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding: 56px 0 48px;
+        text-align: center;
+      }
+
+      .hero-grid {
+        flex-direction: column;
+        gap: 28px;
+      }
+
+      .hero-photo {
+        width: 170px;
+        height: 170px;
+      }
+
+      .hero-bio {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .btn-group {
+        justify-content: center;
+      }
+
+      section {
+        padding: 52px 0;
+      }
+
+      .contact-card {
+        padding: 28px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand">Sohaib ur Rehman Farooqi</a>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-photo-wrap">
+          <img
+            src="me.jpg"
+            alt="Sohaib ur Rehman Farooqi"
+            class="hero-photo"
+          />
+        </div>
+        <div class="hero-content">
+          <span class="hero-tag">B.Sc. Electrical Engineering (2022–2026)</span>
+          <h1>Sohaib ur Rehman Farooqi</h1>
+          <p class="hero-role">
+            Electrical Power Systems &amp; Digital IC / FPGA Engineer
+          </p>
+          <p class="hero-bio">
+            Electrical Engineering graduate from the University of Engineering
+            &amp; Technology (UET) Peshawar with hands-on training in power
+            systems analysis, analog and digital IC design using Cadence
+            Virtuoso, and Verilog HDL verification for FPGA-oriented hardware.
+          </p>
+          <div class="btn-group">
+            <a href="cv.pdf" class="btn btn-primary" download>Download CV</a>
+            <a href="#contact" class="btn btn-outline">Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Numbers Strip -->
+    <section class="numbers-strip" aria-label="Key numbers">
+      <div class="container numbers-grid">
+        <div>
+          <div class="number-value">4 Years</div>
+          <div class="number-label">B.Sc. Electrical Engineering (UET Peshawar)</div>
+        </div>
+        <div>
+          <div class="number-value">3 Protocols</div>
+          <div class="number-label">LIN, RS-485 &amp; IrDA in UART IP Core</div>
+        </div>
+        <div>
+          <div class="number-value">2022–2026</div>
+          <div class="number-label">Undergraduate Leadership &amp; Societies</div>
+        </div>
+      </div>
+    </section>
+
+   <!-- 3. Projects -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">
+         Completed multiple academic and practical engineering projects throughout my four-year Electrical Engineering degree, gaining hands-on experience in circuit design, power systems, electronics, digital IC design, embedded systems, Verilog HDL, control systems,
+          RF communications, smart grids, and embedded systems.
+        </p>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-img">
+              UART IP Core for RISC-V SoCs
+            </div>
+            <div class="project-body">
+              <div class="project-meta">FYP / Industry Project (NECOP Islamabad) &bull; 2025–2026</div>
+              <h3 class="project-title">
+                Reconfigurable Multi-Protocol UART IP Core for RISC-V SoCs
+              </h3>
+              <p class="project-result">
+                Designed a reconfigurable UART IP core supporting LIN, RS-485,
+                and IrDA, built modular RTL architectures, integrated with RISC-V
+                SoC platforms, and validated via simulation, verification, and
+                FPGA hardware implementation.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Verilog</span>
+                <span class="tag">SystemVerilog</span>
+                <span class="tag">RISC-V SoC</span>
+                <span class="tag">FPGA</span>
+                <span class="tag">QuestaSim</span>
+              </div>
+              
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-img">
+              DVD Radial Tracking Stabilization
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Control System Design &bull; 2024</div>
+              <h3 class="project-title">
+                DVD Radial Tracking Stabilization
+              </h3>
+              <p class="project-result">
+                Modeled a fourth-order plant transfer function for a DVD radial
+                tracking system and designed a Notch Filter and Lead-Lag
+                Compensator to suppress resonance at 305.4 rad/s and achieve a
+                settling time below 0.5 s.
+              </p>
+              <div class="tag-list">
+                <span class="tag">MATLAB</span>
+                <span class="tag">SISOTOOL</span>
+                <span class="tag">Notch Filter</span>
+                <span class="tag">Lead-Lag Compensator</span>
+              </div>
+             
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-img">
+              FM Wireless Communication System
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Communication System &bull; 2024</div>
+              <h3 class="project-title">
+                Design of an FM Wireless Communication System
+              </h3>
+              <p class="project-result">
+                Constructed a compact FM transmitter using a Colpitts
+                oscillator and a 2N3904 NPN transistor at a 90.7 MHz carrier
+                frequency, achieving stable audio transmission over 20 ft with
+                frequency stability and acceptable SNR.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Colpitts Oscillator</span>
+                <span class="tag">2N3904</span>
+                <span class="tag">90.7 MHz FM</span>
+                <span class="tag">RF / Analog</span>
+              </div>
+              
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card">
+            <div class="project-img">
+              Smart Grid Communication Network
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Smart Grid &bull; 2023</div>
+              <h3 class="project-title">
+                Smart Grid Communication Network Architecture
+              </h3>
+              <p class="project-result">
+                Engineered a hierarchical network integrating HAN (Zigbee), NAN
+                (LoRa/Fiber), and WAN (Fiber) for over 720 smart grid units,
+                achieving latency below 250 ms and availability exceeding
+                99.5%.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Zigbee (HAN)</span>
+                <span class="tag">LoRa / Fiber (NAN)</span>
+                <span class="tag">Fiber (WAN)</span>
+                <span class="tag">Smart Grid</span>
+              </div>
+              
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card">
+            <div class="project-img">
+              Microcontroller-Based Security System
+            </div>
+            <div class="project-body">
+              <div class="project-meta">MBSD &bull; 2023</div>
+              <h3 class="project-title">
+                Microcontroller-Based Security System
+              </h3>
+              <p class="project-result">
+                Developed a secure electronic lock system using an AT89C51
+                microcontroller with C firmware and control logic including
+                administrative authentication and security lockout mechanisms.
+              </p>
+              <div class="tag-list">
+                <span class="tag">AT89C51</span>
+                <span class="tag">Embedded C</span>
+                <span class="tag">Keil &micro;Vision5</span>
+              </div>
+              
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Experience -->
+    <section id="experience">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <p class="section-subtitle">
+          Engineering training and university leadership roles.
+        </p>
+        <div class="exp-list">
+          <article class="exp-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">IC Design Intern</h3>
+                <div class="exp-org">FAST University Islamabad (FAST-NUCES)</div>
+              </div>
+              <span class="exp-date">2026</span>
+            </div>
+            <ul>
+              <li>
+                Gained practical exposure to semiconductor design workflows for
+                analog and digital integrated circuits.
+              </li>
+              <li>
+                Worked with Cadence Virtuoso for IC design and circuit-level
+                verification tasks.
+              </li>
+            </ul>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Head of Media and Designing Team</h3>
+                <div class="exp-org">
+                  Electrical Engineering Society (EES), UET Peshawar
+                </div>
+              </div>
+              <span class="exp-date">2025 – 2026</span>
+            </div>
+            <ul>
+              <li>
+                Led media production and visual design for society events,
+                promotional campaigns, and formal certificates.
+              </li>
+              <li>
+                Served as Organizer and Executive Member for the EES Expo and
+                co-organized the E-Gaming Expo with the Computer Science
+                Department.
+              </li>
+            </ul>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Head of Graphic Designing Team</h3>
+                <div class="exp-org">
+                  Electrical Engineering Society (EES), UET Peshawar
+                </div>
+              </div>
+              <span class="exp-date">2024 – 2025</span>
+            </div>
+            <ul>
+              <li>
+                Directed graphic design outputs including posters,
+                organizational charts, and event branding materials.
+              </li>
+              <li>
+                Previously served as Graphic Designing Team Member for Zindagi
+                Prize powered by JS Bank (2023–2024) and Member of LDS
+                (2022–2023).
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Skills -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-subtitle">
+          Technical tools and engineering domains.
+        </p>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Power Systems</h3>
+            <div class="tag-list">
+              <span class="tag">ETAP</span>
+              <span class="tag">PSCAD/EMTDC</span>
+              <span class="tag">PowerWorld</span>
+              <span class="tag">Power Generation</span>
+              <span class="tag">Transmission &amp; Distribution</span>
+              <span class="tag">Power System Protection</span>
+              <span class="tag">Electrical Machines</span>
+              <span class="tag">Transformers &amp; Switchgear</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Digital Design, IC &amp; Embedded</h3>
+            <div class="tag-list">
+              <span class="tag">Verilog HDL</span>
+              <span class="tag">QuestaSim</span>
+              <span class="tag">Cadence Virtuoso</span>
+              <span class="tag">FPGA</span>
+              <span class="tag">RISC-V Architecture</span>
+              <span class="tag">Digital Electronics</span>
+              <span class="tag">Embedded Systems</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Control, Modeling &amp; AI/ML</h3>
+            <div class="tag-list">
+              <span class="tag">MATLAB</span>
+              <span class="tag">GNU Octave</span>
+              <span class="tag">Control System Toolbox</span>
+              <span class="tag">SISOtool</span>
+              <span class="tag">CNNs</span>
+              <span class="tag">RNNs</span>
+              <span class="tag">LSTMs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-subtitle" style="margin-bottom: 0;">
+            Open to entry-level engineering and graduate trainee opportunities.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:sohaibfar333@gmail.com" class="contact-item">
+              sohaibfar333@gmail.com
+            </a>
+            <a href="tel:+923171566206" class="contact-item">
+              +92 317 1566206
+            </a>
+            <a
+              href="https://www.linkedin.com/in/sohaiburrehmanfarooqi"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-item"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="https://github.com/sohaibfar333"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-item"
+            >
+              GitHub
+            </a>
+          </div>
+          <a
+            href="https://wa.me/923171566206"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp"
+          >
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Sohaib ur Rehman Farooqi. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/923171566206"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Chat on WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M16.004 3.2c-7.07 0-12.8 5.73-12.8 12.8 0 2.256.59 4.46 1.71 6.404L3.2 28.8l6.58-1.725a12.74 12.74 0 0 0 6.224 1.61h.005c7.068 0 12.796-5.73 12.796-12.8 0-3.42-1.332-6.635-3.75-9.054A12.71 12.71 0 0 0 16.004 3.2zm0 23.32a10.51 10.51 0 0 1-5.356-1.466l-.384-.228-3.904 1.024 1.042-3.806-.25-.398a10.51 10.51 0 0 1-1.614-5.646c0-5.814 4.73-10.544 10.546-10.544 2.816 0 5.464 1.098 7.454 3.09a10.48 10.48 0 0 1 3.088 7.458c0 5.814-4.73 10.544-10.544 10.544l-.078-.028zm5.784-7.9c-.317-.158-1.877-.926-2.168-1.032-.29-.106-.502-.158-.713.158-.21.317-.818 1.032-1.003 1.243-.185.21-.37.237-.686.08-.317-.158-1.337-.493-2.546-1.572-.942-.84-1.577-1.876-1.762-2.193-.185-.317-.02-.488.138-.646.143-.142.317-.37.475-.555.158-.185.21-.317.317-.528.106-.21.053-.396-.026-.555-.08-.158-.713-1.718-.977-2.352-.257-.618-.518-.534-.713-.544l-.607-.01c-.21 0-.555.08-.845.396-.29.317-1.11 1.084-1.11 2.644s1.136 3.066 1.294 3.277c.158.21 2.235 3.413 5.414 4.786.756.326 1.346.522 1.806.668.76.24 1.45.206 1.996.125.609-.09 1.877-.767 2.14-1.508.264-.74.264-1.375.185-1.508-.08-.132-.29-.21-.607-.37z"
+      />
+    </svg>
+  </a>
+</body>
+</html>
